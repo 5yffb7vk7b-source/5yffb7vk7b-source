@@ -1,16 +1,17 @@
-## Hi there 👋
+## AgentBlackbox
 
-<!--
-**5yffb7vk7b-source/5yffb7vk7b-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I built AgentBlackbox, a local observability tool for AI coding assistants.
 
-Here are some ideas to get you started:
+It records command runs, tracks Git changes, stores run history in SQLite, and generates Markdown, JSON, and HTML reports so developers can see what actually happened during AI-assisted coding sessions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Features:
+
+- Git before/after tracking
+- HTML reports
+- run history
+- dashboard command
+- run labels
+- estimated cost tracking
+- GitHub Actions tests
+
+Repo: https://github.com/5yffb7vk7b-source/agentblackbox
